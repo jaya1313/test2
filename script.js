@@ -19,7 +19,7 @@ banana.addEventListener("click",()=>{
 
     banana.style.backgroundColor="pink";
     banana.style.color="black";
-    selected.innerText=;
+    selected.innerText="b";
 })
 grapes.addEventListener("click",()=>{
     grapes.style.backgroundColor="pink";
